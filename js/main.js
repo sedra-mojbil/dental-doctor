@@ -152,13 +152,13 @@ if (simpleBookingForm && simpleBookingMsg) {
         simpleBookingMsg.classList.remove("is-error", "is-success");
 
         if (!name || !phone) {
-            simpleBookingMsg.textContent = "يرجى إدخال الأسم ورقم الجوال.";
+            simpleBookingMsg.textContent = "يرجى إدخال الاسم ورقم الجوال.";
             simpleBookingMsg.classList.add("is-error");
             return;
         }
 
-        const text = `طلب حجز موعد — د. أماني خليل\nالأسم: ${name}\nرقم الجوال: ${phone}\nالخدمة المطلوبة: ${service}`;
-        const whatsappUrl = `https://wa.me/966560610548?text=${encodeURIComponent(text)}`;
+        const text = `طلب حجز موعد — د. ليان المنصور\nالاسم: ${name}\nرقم الجوال: ${phone}\nالخدمة المطلوبة: ${service}`;
+        const whatsappUrl = `https://wa.me/966500000000?text=${encodeURIComponent(text)}`;
 
         simpleBookingMsg.textContent = "شكرا لكم تم تسجيل البيانات بنجاح";
         simpleBookingMsg.classList.add("is-success");
@@ -199,7 +199,7 @@ document.addEventListener("DOMContentLoaded", () => {
             const service = clinicBookingForm.elements["service"]?.value.trim() || "زراعة اسنان";
 
             if (!name) {
-                setBookingFeedback("يرجى إدخال الأسم.", "is-error");
+                setBookingFeedback("يرجى إدخال الاسم.", "is-error");
                 clinicBookingForm.elements["name"]?.focus();
                 return;
             }
@@ -236,7 +236,7 @@ document.addEventListener("DOMContentLoaded", () => {
                         body: JSON.stringify({
                             access_key: WEB3FORMS_ACCESS_KEY,
                             subject: `حجز موعد جديد — ${name}`,
-                            from_name: "موقع عيادة د. أماني خليل",
+                            from_name: "موقع عيادة د. ليان المنصور",
                             name,
                             phone,
                             service
@@ -247,8 +247,8 @@ document.addEventListener("DOMContentLoaded", () => {
                 }
             }
 
-            const whatsappText = `طلب حجز موعد — د. أماني خليل\nالأسم: ${name}\nرقم الجوال: ${phone}\nالخدمة المطلوبة: ${service}`;
-            const whatsappUrl = `https://wa.me/966560610548?text=${encodeURIComponent(whatsappText)}`;
+            const whatsappText = `طلب حجز موعد — د. ليان المنصور\nالاسم: ${name}\nرقم الجوال: ${phone}\nالخدمة المطلوبة: ${service}`;
+            const whatsappUrl = `https://wa.me/966500000000?text=${encodeURIComponent(whatsappText)}`;
 
             setBookingFeedback("شكرا لكم تم تسجيل البيانات بنجاح", "is-success");
             clinicBookingForm.reset();
@@ -281,7 +281,7 @@ document.addEventListener("DOMContentLoaded", () => {
         if (savedBooking && (savedBooking.name || savedBooking.phone || savedBooking.service)) {
             const nameEl = document.createElement("p");
             const nameLabel = document.createElement("strong");
-            nameLabel.textContent = "الأسم: ";
+            nameLabel.textContent = "الاسم: ";
             nameEl.appendChild(nameLabel);
             nameEl.appendChild(document.createTextNode(savedBooking.name || "-"));
 
@@ -300,8 +300,8 @@ document.addEventListener("DOMContentLoaded", () => {
             summaryContainer.replaceChildren(nameEl, phoneEl, serviceEl);
 
             if (whatsappConfirmBtn) {
-                const msg = `طلب حجز موعد — د. أماني خليل\nالأسم: ${savedBooking.name || ""}\nرقم الجوال: ${savedBooking.phone || ""}\nالخدمة المطلوبة: ${savedBooking.service || ""}`;
-                whatsappConfirmBtn.href = `https://wa.me/966560610548?text=${encodeURIComponent(msg)}`;
+                const msg = `طلب حجز موعد — د. ليان المنصور\nالاسم: ${savedBooking.name || ""}\nرقم الجوال: ${savedBooking.phone || ""}\nالخدمة المطلوبة: ${savedBooking.service || ""}`;
+                whatsappConfirmBtn.href = `https://wa.me/966500000000?text=${encodeURIComponent(msg)}`;
             }
         } else {
             const fallbackEl = document.createElement("p");

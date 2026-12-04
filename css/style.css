@@ -1,50 +1,47 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&display=swap');
 :root {
-
-    /* ======================================
-    01. PRIMARY & BRAND COLORS
-    ====================================== */
-
-    --color-primary: #A91D50;
-    --color-primary-light: #DCA3B7;
-    --color-primary-dark: #8E1943;
+    /* BRAND COLORS — SAGE & IVORY */
+    --color-primary: #496B60;
+    --color-primary-light: #A9BDB3;
+    --color-primary-dark: #344F46;
 
     /* Secondary Colors */
-    --color-purple: #c05b7e;
-    --color-purple-light: #FDF5F8;
-    --color-rose-pale: #FFFCFD;
-    --color-rose-soft: #FEF9FB;
-    --color-rose-muted: #EED9E1;  
+    --color-purple: #789487;
+    --color-purple-light: #E8EFEB;
+    --color-rose-pale: #F7F6F1;
+    --color-rose-soft: #F3F5F1;
+    --color-rose-muted: #DCE6DF;
 
-    /* Pearl Colors */
-    --color-pearl: #FAFBFC;
+    /* Neutral Colors */
+    --color-pearl: #F3F5F1;
     --color-pearl-white: #FFFFFF;
     --color-white: #FFFFFF;
 
     /* Text Colors */
-    --color-heading: #30343B;
-    --color-text: #707780;
-    --color-muted: #8B9095;
+    --color-heading: #293A35;
+    --color-text: #65736D;
+    --color-muted: #87928C;
+    --color-body: #65736D;
+    --color-deep-blue: #293A35;
 
     /* Background Colors */
-    --color-background: #FCFCFD;
+    --color-background: #F7F6F1;
     --color-surface: #FFFFFF;
-    --color-section: #FAFBFC;
+    --color-section: #E8EFEB;
 
-   /* Borders */
-   --color-border: #E2E5E9;
-   --color-border-light: #ECEEF1; 
+    /* Borders */
+    --color-border: #DCE4DE;
+    --color-border-light: #E9EDE9;
 
-    /* Status Colors */
-    --color-success: #378B74;
-    --color-error: #C94A65;
+    /* Accent & Status Colors */
+    --color-gold: #B69A70;
+    --color-success: #496B60;
+    --color-error: #B85C5C;
 
-
-    /* ======================================
-    03. TYPOGRAPHY
-    ====================================== */
-
-    --font-heading-ar: 'El Messiri', sans-serif;
+    /* TYPOGRAPHY */
+    --font-heading-ar: 'Cairo', sans-serif;
     --font-body-ar: 'IBM Plex Sans Arabic', sans-serif;
+    --font-ar-body: 'IBM Plex Sans Arabic', sans-serif;
     --font-en: 'Manrope', sans-serif;
 
     /* Font Sizes */
@@ -63,76 +60,37 @@
     --weight-semibold: 600;
     --weight-bold: 700;
 
-
-    /* ======================================
-    04. LAYOUT & SPACING
-    ====================================== */
-
+    /* LAYOUT & SPACING */
     --container-width: 1200px;
-
     --section-padding: 90px;
     --section-padding-mobile: 55px;
-
     --space-xs: 8px;
     --space-sm: 16px;
     --space-md: 24px;
     --space-lg: 40px;
     --space-xl: 60px;
 
-
-    /* ======================================
-    05. BORDER RADIUS
-    ====================================== */
-
+    /* BORDER RADIUS */
     --radius-sm: 8px;
     --radius-md: 14px;
     --radius-lg: 20px;
     --radius-xl: 28px;
     --radius-full: 999px;
 
+    /* SOFTER SHADOWS */
+    --shadow-sm: 0 3px 12px rgba(41, 58, 53, 0.06);
+    --shadow-md: 0 8px 22px rgba(41, 58, 53, 0.09);
+    --shadow-lg: 0 14px 36px rgba(41, 58, 53, 0.12);
 
-   /* ======================================
-   06. SHADOWS
-   ====================================== */
-
-   --shadow-sm: 0 4px 14px rgba(35, 42, 52, 0.14);
-
-   --shadow-md: 0 8px 25px rgba(35, 42, 52, 0.20);
-
-   --shadow-lg: 0 15px 40px rgba(35, 42, 52, 0.25);
-
-
-    /* ======================================
-    07. TRANSITIONS
-    ====================================== */
-
+    /* TRANSITIONS */
     --transition-fast: 0.2s ease;
     --transition-normal: 0.3s ease;
     --transition-slow: 0.5s ease;
 
-
-    /* ======================================
-    08. GRADIENTS
-    ====================================== */
-
-    --gradient-primary: linear-gradient(
-        135deg,
-        #B34770,
-        #9E315A
-    );
-
-    --gradient-elegant: linear-gradient(
-        135deg,
-        #E7BAC9,
-        #C9839C
-    );
-
-    --gradient-pearl: linear-gradient(
-        135deg,
-        #FFFFFF,
-        #F7F8FA
-    );
-
+    /* GRADIENTS */
+    --gradient-primary: linear-gradient(135deg, #496B60, #3D5D52);
+    --gradient-elegant: linear-gradient(135deg, #A9BDB3, #789487);
+    --gradient-pearl: linear-gradient(135deg, #FFFFFF, #F7F6F1);
 }
 
 
@@ -411,7 +369,7 @@ section {
 
 .form-control:focus {
     border-color: var(--color-primary-light);
-    box-shadow: 0 0 0 3px rgba(173, 98, 124, 0.10);
+    box-shadow: 0 0 0 3px rgba(73, 107, 96, 0.12);
 }
 
 .form-control::placeholder {
@@ -442,11 +400,11 @@ section {
 }
 
 .soft-blue-bg {
-    background: #FAFBFC;
+    background: #E8EFEB;
 }
 
 .soft-purple-bg {
-    background: #FAFBFC;
+    background: #F3F5F1;
 }
 
 
@@ -1369,7 +1327,7 @@ section {
 }
 
 .required-star {
-    color: var(--color-error, #C94A65);
+    color: var(--color-error, #B85C5C);
 }
 
 .booking-send-btn {
@@ -1403,12 +1361,12 @@ section {
 
 .partner-tamara {
     color: var(--color-white);
-    background: linear-gradient(135deg, #EEDCE3, #C47F99);
+    background: linear-gradient(135deg, #E8EFEB, #789487);
 }
 
 .partner-tabby {
-    color: #30343B;
-    background: #FAFBFC;
+    color: #293A35;
+    background: #E8EFEB;
     border: 1px solid var(--color-border-light);
 }
 
@@ -1424,7 +1382,7 @@ section {
     gap: 10px;
     padding: 12px 16px;
     border-radius: var(--radius-md);
-    background: var(--color-pearl-white, #F3F2F0);
+    background: var(--color-pearl-white, #F7F6F1);
     font-size: var(--text-sm);
     font-weight: 600;
     margin-bottom: 20px;
@@ -1466,11 +1424,11 @@ section {
 }
 
 .booking-feedback.is-error {
-    color: var(--color-error, #C94A65);
+    color: var(--color-error, #B85C5C);
 }
 
 .booking-feedback.is-success {
-    color: #378B74;
+    color: #496B60;
 }
 
 .thank-you-card {
@@ -1481,13 +1439,13 @@ section {
 }
 
 .thank-you-heading {
-    color: #378B74;
+    color: #496B60;
     margin-bottom: 16px;
 }
 
 .thank-you-summary {
     text-align: right;
-    background: var(--color-pearl-white, #F3F2F0);
+    background: var(--color-pearl-white, #F7F6F1);
     border: 1px solid var(--color-border-light);
     border-radius: var(--radius-md);
     padding: 18px 20px;
@@ -1625,7 +1583,7 @@ TESTIMONIALS SECTION
     width: 40px;
     height: 40px;
     border-radius: 50%;
-    background: var(--color-deep-blue, #30343B);
+    background: var(--color-deep-blue, #293A35);
     color: var(--color-white, #FFFFFF);
     font-family: var(--font-en, "Manrope", sans-serif);
     font-weight: 700;
@@ -1637,23 +1595,23 @@ TESTIMONIALS SECTION
 }
 
 .testimonial-avatar.avatar-purple {
-    background: #C78FA3;
+    background: #789487;
 }
 
 .testimonial-avatar.avatar-navy {
-    background: #59606B;
+    background: #496B60;
     font-family: var(--font-ar-body, "IBM Plex Sans Arabic", sans-serif);
 }
 
 .testimonial-name {
     font-size: 1rem;
     margin: 0 0 2px;
-    color: var(--color-heading, #30343B);
+    color: var(--color-heading, #293A35);
 }
 
 .testimonial-meta {
     font-size: 0.8rem;
-    color: var(--color-muted, #707780);
+    color: var(--color-muted, #65736D);
     margin: 0;
 }
 
@@ -1661,21 +1619,21 @@ TESTIMONIALS SECTION
     display: inline-flex;
     align-items: center;
     gap: 3px;
-    color: #B49A68;
+    color: var(--color-gold);
     font-size: 0.85rem;
     flex-shrink: 0;
 }
 
 .testimonial-time {
     font-size: 0.82rem;
-    color: var(--color-muted, #707780);
+    color: var(--color-muted, #65736D);
     margin: 0 0 12px;
 }
 
 .testimonial-text {
     font-size: 0.95rem;
     line-height: 1.75;
-    color: var(--color-body, #707780);
+    color: var(--color-body, #65736D);
     margin: 0;
 }
 
@@ -1711,7 +1669,7 @@ LOCATION & WORKING HOURS SECTION
 .location-map-box,
 .working-hours-box {
     background: var(--color-surface, #FFFFFF);
-    border: 1px solid var(--color-border-light, #E8E5E2);
+    border: 1px solid var(--color-border-light, #DCE4DE);
     border-radius: var(--radius-lg, 16px);
     padding: clamp(22px, 3vw, 32px);
     display: flex;
@@ -1721,7 +1679,7 @@ LOCATION & WORKING HOURS SECTION
 
 .location-column-title {
     text-align: center;
-    color: var(--color-deep-blue, #30343B);
+    color: var(--color-deep-blue, #293A35);
     font-size: clamp(1.25rem, 2.2vw, 1.7rem);
     margin: 0 0 22px;
 }
@@ -1731,8 +1689,8 @@ LOCATION & WORKING HOURS SECTION
     min-height: 290px;
     border-radius: var(--radius-md, 12px);
     overflow: hidden;
-    border: 1px solid var(--color-border-light, #E8E5E2);
-    background: var(--color-pearl-white, #F3F2F0);
+    border: 1px solid var(--color-border-light, #DCE4DE);
+    background: var(--color-pearl-white, #F7F6F1);
     display: flex;
     flex: 1;
 }
@@ -1760,7 +1718,7 @@ LOCATION & WORKING HOURS SECTION
     width: 48px;
     height: 48px;
     border-radius: 50%;
-    background: var(--color-deep-blue, #30343B);
+    background: var(--color-deep-blue, #293A35);
     color: var(--color-white, #FFFFFF);
     display: inline-flex;
     align-items: center;
@@ -1771,7 +1729,7 @@ LOCATION & WORKING HOURS SECTION
 .clinic-map-placeholder h3 {
     margin: 0;
     font-size: 1.05rem;
-    color: var(--color-deep-blue, #30343B);
+    color: var(--color-deep-blue, #293A35);
 }
 
 .clinic-map-placeholder p {
@@ -1787,7 +1745,7 @@ LOCATION & WORKING HOURS SECTION
 .working-hours-highlight {
     font-size: clamp(1.05rem, 1.7vw, 1.28rem);
     font-weight: 700;
-    color: var(--color-deep-blue, #30343B);
+    color: var(--color-deep-blue, #293A35);
     line-height: 1.8;
     margin: 0 0 22px;
 }
@@ -1795,21 +1753,21 @@ LOCATION & WORKING HOURS SECTION
 .working-hours-contact {
     font-size: clamp(0.98rem, 1.5vw, 1.15rem);
     line-height: 1.9;
-    color: var(--color-body, #707780);
+    color: var(--color-body, #65736D);
     margin: 0;
 }
 
 .contact-phone-link,
 .contact-whatsapp-link {
     font-weight: 700;
-    color: var(--color-purple, #A91D50);
+    color: var(--color-purple, #496B60);
     text-decoration: underline;
     text-underline-offset: 4px;
 }
 
 .contact-phone-link:hover,
 .contact-whatsapp-link:hover {
-    color: var(--color-deep-blue, #30343B);
+    color: var(--color-deep-blue, #293A35);
 }
 
 @media (max-width: 900px) {
